@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #D3EAE8;
+    width: 300px;
+}
+
+#container {
+    padding: 12px;
+}
+
+#header {
+    text-align: center;
+    font-weight: bold;
+    color: #206BE7;
+    margin-bottom: 10px;
+}
+
+#scan {
+    width: 100%;
+    padding: 8px;
+    background: #6DFACD;
+    color: #206BE7;
+    border: 2px outset #39f4c2;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#loading {
+    margin-top: 10px;
+    color: #206BE7;
+    font-style: italic;
+}
+
+#result {
+    margin-top: 10px;
+    color: #206BE7;
+    font-size: 14px;
+}
+
+.hidden {
+    display: none;
+}

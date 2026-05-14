@@ -1,0 +1,54 @@
+{
+  "manifest_version": 2,
+
+  "name": "WebGuard AI",
+
+  "version": "1.0",
+
+  "description": "Detects suspicious webpage characteristics using AI.",
+
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "storage",
+    "<all_urls>",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+
+  "browser_action": {
+    "default_title": "WebGuard AI",
+    "default_icon": {
+      "16": "icons/webGuardIcon.png",
+      "48": "icons/webGuardIcon.png",
+      "128": "icons/webGuardIcon.png"
+    }
+  },
+
+  "icons": {
+    "16": "icons/webGuardIcon.png",
+    "48": "icons/webGuardIcon.png",
+    "128": "icons/webGuardIcon.png"
+  },
+
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "webguard-ai@local",
+      "strict_min_version": "78.0"
+    }
+  },
+
+  "content_security_policy": "script-src 'self'; object-src 'self'; connect-src https://generativelanguage.googleapis.com"
+}
